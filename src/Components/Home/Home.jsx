@@ -67,7 +67,7 @@ const Home = () => {
               transition={{ delay: 0.4, x: { type: "spring", stiffness: 50 }, opacity: { duration: 1 }, ease: "easeIn", duration: 1 }}
               className="py-6 md:w-2/3 text-[17px] leading-8 text-gray-200"
             >
-              Creative and detail-oriented <span className="text-blue-500 font-semibold">MERN Stack Developer</span> 
+              Creative and detail-oriented <span className="text-blue-500 font-semibold">MERN Stack Developer </span> 
               specializing in crafting responsive, user-centric web interfaces with 
               <span className="text-pink-400 font-semibold"> React, Tailwind CSS, Redux Toolkit</span> and modern UI animations. 
               Passionate about scalable backend design using <span className="text-green-500 font-semibold">Node.js, Express.js, MongoDB</span>, 
